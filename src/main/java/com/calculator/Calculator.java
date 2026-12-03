@@ -25,7 +25,7 @@ public class Calculator {
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
 		int x=9; int q=10;
-		if(q=q){
+		if(q==q){
 			x=0;
 		}
         System.out.println("Simple Calculator");
