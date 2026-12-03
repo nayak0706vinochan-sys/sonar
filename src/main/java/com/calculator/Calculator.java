@@ -24,7 +24,7 @@ public class Calculator {
     
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
-		int x,q=10;
+		int x; int q=10;
 		if(q=q){
 			x=0;
 		}
