@@ -13,7 +13,6 @@ public class Calculator {
 
     public int multiply(int a, int b) {
         return a * b;
-		return a * b;
     }
 
     public double divide(int a, int b) {
@@ -25,7 +24,10 @@ public class Calculator {
     
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
-
+		int x,q=10;
+		if(q=q){
+			x=0;
+		}
         System.out.println("Simple Calculator");
         System.out.println("Addition: " + calculator.add(10, 5));
         System.out.println("Subtraction: " + calculator.subtract(10, 5));
